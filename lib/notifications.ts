@@ -1,0 +1,32 @@
+export {
+  STUDY_REMINDER_CHANNEL_ID,
+  SOCIAL_MESSAGES_CHANNEL_ID,
+  GROUP_ACTIVITY_CHANNEL_ID,
+  ANNOUNCEMENTS_CHANNEL_ID,
+  ACHIEVEMENTS_CHANNEL_ID,
+  capturePresentedNotifications,
+  createNormalizedNotification,
+  dispatchPersistentNotification,
+  ensureAndroidNotificationChannels,
+  getChannelIdForKind,
+  getNotificationPermissionStatus,
+  isExpoGoNotificationRuntime,
+  notificationFromExpoNotification,
+  notificationFromExpoResponse,
+  registerDevicePushToken,
+  requestNotificationPermission,
+  syncUpcomingPlannerReminder,
+  unregisterDevicePushToken,
+} from './notifications/notificationService';
+
+export {
+  getLegacyNotificationDestination as getNotificationDestination,
+  resolveNotificationDestination,
+  navigateWithAppNav,
+  setPendingNotificationIntent,
+  getPendingNotificationIntent,
+  clearPendingNotificationIntent,
+  flushPendingNotificationIntent,
+  isDuplicateNotificationTap,
+  clearNotificationTapGuard,
+} from './notifications/notificationRouter';
